@@ -140,6 +140,14 @@
     "Sante": [],
     "CSEE": [
       {
+        "id": "com-1795871020164-v4zd",
+        "title": "Repas Spectacle Noël 2026",
+        "date": "2026-11-24",
+        "url": "https://raw.githubusercontent.com/erwin1250/planning-voa-content/main/documents/Affiche_repas_spectacle_Noel_2026.pdf",
+        "content": "",
+        "protected": false
+      },
+      {
         "id": "com-1795870666896-nno4",
         "title": "Déroulement Noël 2026",
         "date": "2026-11-24",
