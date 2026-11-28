@@ -97,6 +97,14 @@
     ],
     "CGT": [
       {
+        "id": "com-1795871239145-mc40",
+        "title": "Appel à la grève et manifestation du Mardi 1er Décembre 2026",
+        "date": "2026-11-28",
+        "url": "https://raw.githubusercontent.com/erwin1250/planning-voa-content/main/documents/Appel à la grève 1er Decembre 2026.pdf",
+        "content": "",
+        "protected": false
+      },
+      {
         "id": "com-1790322266062-dtdd",
         "title": "CSEC du 26/09/2026",
         "date": "2026-09-25",
