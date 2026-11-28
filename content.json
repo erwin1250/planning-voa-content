@@ -65,6 +65,14 @@
   "communiques": {
     "CRCSE": [
       {
+        "id": "com-1795870286224-sztc",
+        "title": "Compte-rendu réunion CRCSE Novembre 2026",
+        "date": "2026-11-19",
+        "url": "https://raw.githubusercontent.com/erwin1250/planning-voa-content/main/documents/CRCSE%202026%2011.pdf",
+        "content": "",
+        "protected": false
+      },
+      {
         "id": "com-1790321944089-mse0",
         "title": "Compte-rendu réunion CRCSE Septembre 2026",
         "date": "2026-09-25",
