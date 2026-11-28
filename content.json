@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-09-25",
+  "lastUpdated": "2026-11-28",
   "news": [
     {
       "id": "news-1787666536112-svur",
@@ -166,6 +166,12 @@
         "title": "Aide licence sportive 2026-2027",
         "date": "2026-08-05",
         "url": "https://raw.githubusercontent.com/erwin1250/planning-voa-content/main/documents/Affiche_aide_licence_sportive_2026-2027__1_.pdf"
+      },
+      {
+        "id": "com-1795846610424-oz08",
+        "title": "Pause Guitare 2027",
+        "date": "2026-11-28",
+        "url": "https://raw.githubusercontent.com/erwin1250/planning-voa-content/main/documents/Affiche_de_presentation_pause_guitare_2027.pdf"
       }
     ]
   },
