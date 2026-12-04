@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-04",
   "news": [
     {
       "id": "news-1795871466857-murh",
@@ -106,6 +106,14 @@
       }
     ],
     "CGT": [
+      {
+        "id": "com-1796403265931-wy44",
+        "title": "COMPTE RENDU SYNDICAL CGT • CSSCT Décembre 2026",
+        "date": "2026-12-04",
+        "url": "https://raw.githubusercontent.com/erwin1250/planning-voa-content/main/documents/Compte Rendu Syndical CSSCT du 02 décemnre 2026.pdf",
+        "content": "",
+        "protected": false
+      },
       {
         "id": "com-1795871239145-mc40",
         "title": "Appel à la grève et manifestation du Mardi 1er Décembre 2026",
